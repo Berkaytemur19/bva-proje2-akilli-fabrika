@@ -1,0 +1,62 @@
+{
+  "stuck": {
+    "makine": [
+      82,
+      15,
+      4
+    ],
+    "saat": 24,
+    "satir": 72
+  },
+  "noise": {
+    "makine": [
+      31,
+      20,
+      98,
+      16,
+      90,
+      72,
+      13,
+      78,
+      57,
+      6
+    ],
+    "sensor": "vibration"
+  },
+  "gap": {
+    "makine_baslangic_uzunluk": {
+      "5": [
+        5231,
+        6
+      ],
+      "13": [
+        4897,
+        7
+      ],
+      "30": [
+        6165,
+        11
+      ],
+      "32": [
+        6045,
+        10
+      ],
+      "67": [
+        3736,
+        7
+      ]
+    },
+    "silinen_satir": 41
+  },
+  "boyut": "M",
+  "orijinal_satir": 876100,
+  "kirli_satir": 880532,
+  "inj_type_sayilari": {
+    "spike": 4394,
+    "null": 68396,
+    "temiz": 801418,
+    "impossible": 1779,
+    "stuck": 72,
+    "duplicate": 4473
+  }
+}

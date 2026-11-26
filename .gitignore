@@ -1,0 +1,26 @@
+# Veri ve büyük çıktılar git'e girmez
+data/
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Gizli anahtarlar
+kaggle.json
+access_token
+.env
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+# Yerel çalışma notları (teslim reposunda yer almaz)
+CLAUDE.md
+ILERLEME.md
+BASLANGIC_PROMPTU.md
+docs/
+sunum/sunum_taslagi.md

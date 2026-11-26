@@ -1,0 +1,10 @@
+flowchart LR
+  S["Sensör simülatörü<br/>100 / 1.000 / 10.000 olay/sn"] -->|JSON-lines, atomik yazım| I["data/stream_in/"]
+  I --> R["Spark Structured Streaming<br/>readStream (şema açık)<br/>1 sn micro-batch"]
+  P["Makine normal profili<br/>(batch'ten, statik)"] -->|stream-static join| Q1
+  R --> Q1["Q1 alarm<br/>z-skoru > 3 → alarm<br/>(stateless)"]
+  R --> Q2["Q2 pencere özetleri<br/>1 dk pencere / 30 sn kayma<br/>watermark 2 dk (stateful)"]
+  Q1 --> O1["Parquet: alarmlar<br/>+ gecikme ölçümü"]
+  Q2 --> O2["Memory sink<br/>pencere özetleri"]
+  C["Checkpoint<br/>data/checkpoints/"] -.-> Q1
+  C -.-> Q2

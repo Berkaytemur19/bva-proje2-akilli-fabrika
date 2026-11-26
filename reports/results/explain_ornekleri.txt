@@ -1,0 +1,12 @@
+===== CSV — filter(machineID=7).select(datetime, vibration) [L]
+*(1) Project [datetime#6404, vibration#6409]
++- *(1) Filter (isnotnull(machineID#6405) AND (machineID#6405 = 7))
+   +- FileScan csv [datetime#6404,machineID#6405,vibration#6409] Batched: false, DataFilters: [isnotnull(machineID#6405), (machineID#6405 = 7)], Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/C:/Users/1berk/bva-proje2-akilli-fabrika/data/scaled/L/csv/telem..., PartitionFilters: [], PushedFilters: [IsNotNull(machineID), EqualTo(machineID,7)], ReadSchema: struct<datetime:timestamp,machineID:int,vibration:double>
+
+
+===== PARQUET — filter(machineID=7).select(datetime, vibration) [L]
+*(1) Project [datetime#7663, vibration#7668]
++- *(1) Filter (isnotnull(machineID#7664) AND (machineID#7664 = 7))
+   +- *(1) ColumnarToRow
+      +- FileScan parquet [datetime#7663,machineID#7664,vibration#7668] Batched: true, DataFilters: [isnotnull(machineID#7664), (machineID#7664 = 7)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/C:/Users/1berk/bva-proje2-akilli-fabrika/data/scaled/L/parquet/t..., PartitionFilters: [], PushedFilters: [IsNotNull(machineID), EqualTo(machineID,7)], ReadSchema: struct<datetime:timestamp,machineID:int,vibration:double>
+

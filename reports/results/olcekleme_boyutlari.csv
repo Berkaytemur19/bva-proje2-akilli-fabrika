@@ -1,0 +1,16 @@
+boyut,tablo,satir,parquet_mb,csv_mb
+S,telemetry,105132,3.49,9.1
+S,errors,440,0.0,0.01
+S,maint,406,0.0,0.01
+S,failures,70,0.0,0.0
+S,machines,12,0.0,0.0
+M,telemetry,876100,28.89,76.43
+M,errors,3919,0.02,0.12
+M,maint,3286,0.01,0.09
+M,failures,761,0.0,0.02
+M,machines,100,0.0,0.0
+L,telemetry,5256600,173.36,488.3
+L,errors,23514,0.05,0.71
+L,maint,19716,0.03,0.58
+L,failures,4566,0.01,0.13
+L,machines,600,0.0,0.01

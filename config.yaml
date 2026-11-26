@@ -1,0 +1,79 @@
+# BVA Proje 2 — tüm parametreler burada. Kod içine sayı gömme, buradan oku.
+
+seed: 42
+
+# Windows'a özel yollar (sadece süreç içinde ayarlanır; Linux/Mac'te yok sayılır)
+env:
+  JAVA_HOME: "C:\\Program Files\\Java\\jdk-17"
+  HADOOP_HOME: "C:\\hadoop"        # içinde bin\winutils.exe olmalı
+
+spark:
+  app_name: bva-proje2-akilli-fabrika
+  master: "local[*]"
+  driver_memory: "12g"          # 32 GB RAM'li makine için; zayıf makinede 4g yap
+  shuffle_partitions: 32        # local'de 200 (varsayılan) gereksiz küçük task üretir
+  timezone: "UTC"
+  log_level: "WARN"
+
+dataset:
+  kaggle_slug: "arnabbiswas1/microsoft-azure-predictive-maintenance"
+  tables: [telemetry, errors, maint, failures, machines]
+  sensors: [volt, rotate, pressure, vibration]
+  n_machines: 100
+
+# Sentetik ölçekleme
+sizes:
+  S: {mode: subset, n_machines: 12}   # ~105K satır
+  M: {mode: subset, n_machines: 100}  # ~876K satır (orijinal)
+  L: {mode: replicate, k: 6}          # ~5,26M satır
+scaling_noise:
+  multiplicative_sigma: 0.01
+  additive_sigma: 0.0
+
+# Etiket ve ayrım
+label:
+  horizon_hours: 24
+split:
+  train_end: "2015-09-30 23:00:00"
+  test_start: "2015-10-02 00:00:00"   # 24 saatlik boşluk: train etiketi test'e taşmasın
+
+features:
+  windows_hours: [3, 24]
+
+# Hata enjeksiyonu oranları
+inject:
+  null_cell_rate: 0.02
+  gap_machines: 5
+  gap_hours: [6, 12]
+  noise_sensor: vibration
+  noise_sigma_ratio: 1.0          # eklenen gürültü std = oran × sensör std
+  spike_rate: 0.005
+  spike_factor: [5, 10]
+  impossible_rate: 0.002
+  duplicate_rate: 0.005
+  stuck_machines: 3
+  stuck_hours: 24
+  noise_machines: 10
+
+# Temizleme kuralları (Öğrenci 2). Fiziksel sınırlar EDA'daki gerçek min/max'ın geniş dışında seçildi.
+quality:
+  bounds:
+    volt: [50, 400]
+    rotate: [50, 900]
+    pressure: [20, 300]
+    vibration: [5, 150]
+  robust_z_threshold: 6.0     # |x - medyan| / (1.4826 · MAD)
+  stuck_window_hours: 6       # bu kadar saat std = 0 → donmuş sensör
+  long_gap_hours: 6           # bundan uzun boşluk "uzun boşluk" olarak işaretlenir
+  noisy_machine_ratio: 1.25   # makinenin 1s-fark robust std (IQR/1,349) değeri, makine medyanının bu katından büyükse "gürültülü"
+
+benchmark:
+  warmup: 1
+  repeats: 3
+
+streaming:
+  rates_per_sec: [100, 1000, 10000]
+  run_seconds: 60
+  window: "1 minute"
+  slide: "30 seconds"
+  watermark: "2 minutes"

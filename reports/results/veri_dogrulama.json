@@ -1,0 +1,114 @@
+{
+  "kaynak": "Kaggle: arnabbiswas1/microsoft-azure-predictive-maintenance",
+  "tablolar": {
+    "telemetry": {
+      "dosya": "PdM_telemetry.csv",
+      "satir": 876100,
+      "sutunlar": [
+        "datetime",
+        "machineID",
+        "volt",
+        "rotate",
+        "pressure",
+        "vibration"
+      ],
+      "sutunlar_beklenen_ile_ayni": true,
+      "boyut_mb": 76.43,
+      "makine_sayisi": 100,
+      "eksik_hucre": 0,
+      "tekrar_eden_satir": 0,
+      "tarih_min": "2015-01-01 06:00:00",
+      "tarih_max": "2016-01-01 06:00:00"
+    },
+    "errors": {
+      "dosya": "PdM_errors.csv",
+      "satir": 3919,
+      "sutunlar": [
+        "datetime",
+        "machineID",
+        "errorID"
+      ],
+      "sutunlar_beklenen_ile_ayni": true,
+      "boyut_mb": 0.12,
+      "makine_sayisi": 100,
+      "eksik_hucre": 0,
+      "tekrar_eden_satir": 0,
+      "tarih_min": "2015-01-01 06:00:00",
+      "tarih_max": "2016-01-01 05:00:00",
+      "errorID_dagilimi": {
+        "error1": 1010,
+        "error2": 988,
+        "error3": 838,
+        "error4": 727,
+        "error5": 356
+      }
+    },
+    "maint": {
+      "dosya": "PdM_maint.csv",
+      "satir": 3286,
+      "sutunlar": [
+        "datetime",
+        "machineID",
+        "comp"
+      ],
+      "sutunlar_beklenen_ile_ayni": true,
+      "boyut_mb": 0.1,
+      "makine_sayisi": 100,
+      "eksik_hucre": 0,
+      "tekrar_eden_satir": 0,
+      "tarih_min": "2014-06-01 06:00:00",
+      "tarih_max": "2016-01-01 06:00:00",
+      "comp_dagilimi": {
+        "comp1": 804,
+        "comp2": 863,
+        "comp3": 808,
+        "comp4": 811
+      }
+    },
+    "failures": {
+      "dosya": "PdM_failures.csv",
+      "satir": 761,
+      "sutunlar": [
+        "datetime",
+        "machineID",
+        "failure"
+      ],
+      "sutunlar_beklenen_ile_ayni": true,
+      "boyut_mb": 0.02,
+      "makine_sayisi": 98,
+      "eksik_hucre": 0,
+      "tekrar_eden_satir": 0,
+      "tarih_min": "2015-01-02 03:00:00",
+      "tarih_max": "2015-12-31 06:00:00",
+      "failure_dagilimi": {
+        "comp1": 192,
+        "comp2": 259,
+        "comp3": 131,
+        "comp4": 179
+      }
+    },
+    "machines": {
+      "dosya": "PdM_machines.csv",
+      "satir": 100,
+      "sutunlar": [
+        "machineID",
+        "model",
+        "age"
+      ],
+      "sutunlar_beklenen_ile_ayni": true,
+      "boyut_mb": 0.0,
+      "makine_sayisi": 100,
+      "eksik_hucre": 0,
+      "tekrar_eden_satir": 0,
+      "model_dagilimi": {
+        "model1": 16,
+        "model2": 17,
+        "model3": 35,
+        "model4": 32
+      },
+      "age_min": 0,
+      "age_max": 20
+    }
+  },
+  "dogrulama_basarili": true
+}

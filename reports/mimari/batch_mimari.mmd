@@ -1,0 +1,9 @@
+flowchart LR
+  A["Ham CSV<br/>PdM_*.csv"] --> B["Bronze<br/>Parquet, ham<br/>(Ö1)"]
+  B --> C["Silver<br/>temizlenmiş<br/>(Ö2 kalite pipeline)"]
+  C --> D["Gold<br/>58 özellik + etiket<br/>(Ö3 window/join)"]
+  D --> E["Model<br/>Spark MLlib RF<br/>(Ö4)"]
+  E --> F["Skor + Rapor<br/>riskli makineler"]
+  subgraph Spark local mode
+    B; C; D; E
+  end

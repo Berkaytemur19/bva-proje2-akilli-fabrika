@@ -1,0 +1,126 @@
+{
+  "once": [
+    {
+      "veri": "orijinal",
+      "satir": 876100,
+      "tekrar_eden_satir": 0,
+      "eksik_saat": 0,
+      "donmus_satir": 0,
+      "eksik_hucre": 0,
+      "aralik_disi": 0,
+      "robust_z_uc_deger": 51,
+      "gurultulu_makine": []
+    },
+    {
+      "veri": "kirli (enjekte)",
+      "satir": 880532,
+      "tekrar_eden_satir": 4473,
+      "eksik_saat": 41,
+      "donmus_satir": 72,
+      "eksik_hucre": 70983,
+      "aralik_disi": 6206,
+      "robust_z_uc_deger": 52,
+      "gurultulu_makine": [
+        6,
+        13,
+        16,
+        20,
+        31,
+        57,
+        72,
+        78,
+        90,
+        98
+      ]
+    }
+  ],
+  "sonra": [
+    {
+      "veri": "orijinal → temiz",
+      "satir": 876100,
+      "tekrar_eden_satir": 0,
+      "eksik_saat": 0,
+      "donmus_satir": 0,
+      "eksik_hucre": 0,
+      "aralik_disi": 0,
+      "robust_z_uc_deger": 0,
+      "gurultulu_makine": []
+    },
+    {
+      "veri": "kirli → temiz",
+      "satir": 876100,
+      "tekrar_eden_satir": 0,
+      "eksik_saat": 0,
+      "donmus_satir": 116,
+      "eksik_hucre": 0,
+      "aralik_disi": 0,
+      "robust_z_uc_deger": 4,
+      "gurultulu_makine": []
+    }
+  ],
+  "orijinalde_yanlis_alarm": {
+    "flag_outlier": 51,
+    "flag_stuck": 0,
+    "flag_gap": 0,
+    "gurultulu_makine": []
+  },
+  "tespit": {
+    "uc_deger (spike+impossible)": {
+      "enjekte": 6173,
+      "tespit_dogru": 6173,
+      "yanlis_alarm": 50,
+      "recall": 1.0,
+      "precision": 0.992
+    },
+    "donmus_sensor": {
+      "enjekte": 72,
+      "tespit_dogru": 72,
+      "yanlis_alarm": 0,
+      "recall": 1.0,
+      "precision": 1.0
+    },
+    "eksik_hucre": {
+      "enjekte": 68396,
+      "tespit_dogru": 68396,
+      "yanlis_alarm": 0,
+      "recall": 1.0,
+      "precision": 1.0
+    },
+    "tekrar_eden": {
+      "enjekte": 4473,
+      "silinen": 4473
+    },
+    "eksik_saat": {
+      "enjekte": 41,
+      "eklenen": 41
+    },
+    "gurultulu_makine": {
+      "enjekte": [
+        6,
+        13,
+        16,
+        20,
+        31,
+        57,
+        72,
+        78,
+        90,
+        98
+      ],
+      "tespit": [
+        6,
+        13,
+        16,
+        20,
+        31,
+        57,
+        72,
+        78,
+        90,
+        98
+      ],
+      "recall": 1.0,
+      "precision": 1.0
+    }
+  }
+}

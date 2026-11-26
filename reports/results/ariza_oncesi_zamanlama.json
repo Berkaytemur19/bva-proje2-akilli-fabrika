@@ -1,0 +1,87 @@
+{
+  "hata_sonraki_arizaya_kalan_saat_dagilimi": {
+    "(-0.1, 0.0]": 3,
+    "(0.0, 6.0]": 15,
+    "(6.0, 12.0]": 19,
+    "(12.0, 18.0]": 17,
+    "(18.0, 23.0]": 12,
+    "(23.0, 24.0]": 1002,
+    "(24.0, 36.0]": 34,
+    "(36.0, 48.0]": 24,
+    "(48.0, 72.0]": 57,
+    "(72.0, 168.0]": 210,
+    "(168.0, 1000000000.0]": 2141
+  },
+  "tam_24_saat_once_hata_sayisi": 1002,
+  "toplam_hata_kaydi": 3919,
+  "onceki_24s_en_az_bir_hata_olan_ariza_olayi": 705,
+  "toplam_ariza_olayi_(makine,saat)": 719,
+  "ariza_oncesi_k_saat_ilgili_sensor_abs_z": {
+    "1": {
+      "comp1_volt": 1.377,
+      "comp2_rotate": 1.46,
+      "comp3_pressure": 2.361,
+      "comp4_vibration": 1.692
+    },
+    "6": {
+      "comp1_volt": 1.309,
+      "comp2_rotate": 1.617,
+      "comp3_pressure": 2.066,
+      "comp4_vibration": 1.76
+    },
+    "12": {
+      "comp1_volt": 1.281,
+      "comp2_rotate": 1.388,
+      "comp3_pressure": 2.063,
+      "comp4_vibration": 1.871
+    },
+    "23": {
+      "comp1_volt": 1.174,
+      "comp2_rotate": 1.417,
+      "comp3_pressure": 2.231,
+      "comp4_vibration": 1.815
+    },
+    "24": {
+      "comp1_volt": 1.317,
+      "comp2_rotate": 1.407,
+      "comp3_pressure": 2.123,
+      "comp4_vibration": 1.778
+    },
+    "25": {
+      "comp1_volt": 1.273,
+      "comp2_rotate": 1.562,
+      "comp3_pressure": 2.103,
+      "comp4_vibration": 1.841
+    },
+    "36": {
+      "comp1_volt": 1.271,
+      "comp2_rotate": 1.462,
+      "comp3_pressure": 2.251,
+      "comp4_vibration": 1.788
+    },
+    "48": {
+      "comp1_volt": 1.277,
+      "comp2_rotate": 1.425,
+      "comp3_pressure": 2.28,
+      "comp4_vibration": 1.749
+    },
+    "60": {
+      "comp1_volt": 0.118,
+      "comp2_rotate": 0.064,
+      "comp3_pressure": 0.076,
+      "comp4_vibration": 0.035
+    },
+    "72": {
+      "comp1_volt": 0.005,
+      "comp2_rotate": 0.036,
+      "comp3_pressure": 0.012,
+      "comp4_vibration": 0.054
+    },
+    "96": {
+      "comp1_volt": 0.014,
+      "comp2_rotate": 0.064,
+      "comp3_pressure": 0.003,
+      "comp4_vibration": 0.004
+    }
+  }
+}

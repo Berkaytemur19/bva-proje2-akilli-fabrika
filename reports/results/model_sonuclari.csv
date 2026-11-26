@@ -1,0 +1,3 @@
+model,boyut,ozellik_sayisi,train_satir,test_satir,rastgele_model_pr_auc,pr_auc,roc_auc,esik_dogrulamadan,egitim_sn,esik,precision,recall,f1,accuracy,tp,fp,fn,tn,gunluk_alarm_saati,test_ariza_olayi,yakalanan_olay,olay_recall,medyan_erken_uyari_saat
+LogisticRegression (baseline),M,58,654600,219100,0.018,0.8402,0.9973,0.87,7.7,0.87,0.7312,0.8772,0.7976,0.992,3458,1271,484,213887,51.4,163,162,0.9939,24.0
+RandomForest,M,58,654600,219100,0.018,0.9985,1.0,0.56,15.7,0.56,0.9922,0.9947,0.9934,0.9998,3921,31,21,215127,43.0,163,163,1.0,24.0

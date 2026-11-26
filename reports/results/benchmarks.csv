@@ -1,0 +1,46 @@
+deney,boyut,satir_sayisi,format,motor,islem,tekrar,sure_sn,sure_min,sure_max,bellek_mb,disk_mb,tarih,cpu,ram_gb,os,python,spark,java
+B4_ozellik_uretimi,S,105132,parquet,spark,window+join+label (noop),3,2.447,2.42,2.564,2596.9,,2026-11-25T23:30:28,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B4_ozellik_uretimi,M,876100,parquet,spark,window+join+label (noop),3,5.163,4.942,5.465,5559.9,,2026-11-25T23:31:14,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B4_ozellik_uretimi,L,5256600,parquet,spark,window+join+label (noop),3,23.851,21.769,27.412,6356.2,,2026-11-25T23:33:11,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B1_okuma_aggregation,S,105132,csv,spark,makine×gün agg (noop),3,0.342,0.319,0.464,1155.2,,2026-11-25T23:35:11,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B2a_column_pruning,S,105132,csv,spark,tek sütun avg(vibration),3,0.125,0.106,0.135,1178.0,,2026-11-25T23:35:12,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B2b_predicate_pushdown,S,105132,csv,spark,machineID=7 filtre + count,3,0.106,0.105,0.107,1149.8,,2026-11-25T23:35:13,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B1_okuma_aggregation,S,105132,parquet,spark,makine×gün agg (noop),3,0.237,0.226,0.268,1186.8,,2026-11-25T23:35:14,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B2a_column_pruning,S,105132,parquet,spark,tek sütun avg(vibration),3,0.108,0.107,0.118,1191.9,,2026-11-25T23:35:14,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B2b_predicate_pushdown,S,105132,parquet,spark,machineID=7 filtre + count,3,0.099,0.094,0.103,1197.7,,2026-11-25T23:35:15,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B1_okuma_aggregation,M,876100,csv,spark,makine×gün agg (noop),3,0.511,0.469,0.529,3734.2,,2026-11-25T23:35:17,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B2a_column_pruning,M,876100,csv,spark,tek sütun avg(vibration),3,0.178,0.161,0.186,3727.1,,2026-11-25T23:35:18,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B2b_predicate_pushdown,M,876100,csv,spark,machineID=7 filtre + count,3,0.155,0.153,0.157,3728.9,,2026-11-25T23:35:19,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B1_okuma_aggregation,M,876100,parquet,spark,makine×gün agg (noop),3,0.386,0.367,0.409,3784.4,,2026-11-25T23:35:21,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B2a_column_pruning,M,876100,parquet,spark,tek sütun avg(vibration),3,0.136,0.134,0.14,3791.7,,2026-11-25T23:35:21,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B2b_predicate_pushdown,M,876100,parquet,spark,machineID=7 filtre + count,3,0.127,0.126,0.13,3840.2,,2026-11-25T23:35:22,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B1_okuma_aggregation,L,5256600,csv,spark,makine×gün agg (noop),3,1.644,1.642,1.68,3853.0,,2026-11-25T23:35:29,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B2a_column_pruning,L,5256600,csv,spark,tek sütun avg(vibration),3,0.64,0.634,0.655,3842.1,,2026-11-25T23:35:31,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B2b_predicate_pushdown,L,5256600,csv,spark,machineID=7 filtre + count,3,0.504,0.495,0.507,3842.8,,2026-11-25T23:35:34,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B1_okuma_aggregation,L,5256600,parquet,spark,makine×gün agg (noop),3,0.551,0.522,0.556,3885.2,,2026-11-25T23:35:36,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B2a_column_pruning,L,5256600,parquet,spark,tek sütun avg(vibration),3,0.188,0.186,0.204,3888.1,,2026-11-25T23:35:37,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B2b_predicate_pushdown,L,5256600,parquet,spark,machineID=7 filtre + count,3,0.183,0.174,0.187,3889.7,,2026-11-25T23:35:38,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B3_motor,S,105132,parquet,pandas,oku + makine×gün agg,3,0.027,0.026,0.027,140.9,,2026-11-25T23:35:39,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,,
+B3_motor,M,876100,parquet,pandas,oku + makine×gün agg,3,0.202,0.2,0.21,327.9,,2026-11-25T23:35:40,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,,
+B3_motor,L,5256600,parquet,pandas,oku + makine×gün agg,3,1.191,1.181,1.193,1028.9,,2026-11-25T23:35:47,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,,
+B3_motor,S,105132,parquet,spark,oku + makine×gün agg,3,0.306,0.284,0.349,1432.4,,2026-11-25T23:35:56,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B3_motor,M,876100,parquet,spark,oku + makine×gün agg,3,0.404,0.387,0.409,2143.9,,2026-11-25T23:35:58,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B3_motor,L,5256600,parquet,spark,oku + makine×gün agg,3,0.529,0.491,0.607,2714.5,,2026-11-25T23:36:00,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B7_batch,S,105132,csv→parquet,spark,bronze,1,2.34,,,2860.7,,2026-11-26T00:16:31,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B7_batch,S,105132,csv→parquet,spark,silver,1,52.45,,,2860.7,,2026-11-26T00:16:31,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B7_batch,S,105132,csv→parquet,spark,gold,1,9.4,,,2860.7,,2026-11-26T00:16:31,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B7_batch,S,105132,csv→parquet,spark,skor,1,3.01,,,2860.7,,2026-11-26T00:16:31,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B7_batch,S,105132,csv→parquet,spark,rapor,1,0.92,,,2860.7,,2026-11-26T00:16:31,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B7_batch,S,105132,csv→parquet,spark,toplam,1,68.12,,,2860.7,,2026-11-26T00:16:31,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B7_batch,M,876100,csv→parquet,spark,bronze,1,1.7,,,6481.1,,2026-11-26T00:18:02,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B7_batch,M,876100,csv→parquet,spark,silver,1,64.46,,,6481.1,,2026-11-26T00:18:02,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B7_batch,M,876100,csv→parquet,spark,gold,1,16.64,,,6481.1,,2026-11-26T00:18:02,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B7_batch,M,876100,csv→parquet,spark,skor,1,6.31,,,6481.1,,2026-11-26T00:18:02,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B7_batch,M,876100,csv→parquet,spark,rapor,1,0.88,,,6481.1,,2026-11-26T00:18:02,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B7_batch,M,876100,csv→parquet,spark,toplam,1,90.0,,,6481.1,,2026-11-26T00:18:02,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B7_batch,L,5256600,csv→parquet,spark,bronze,1,4.25,,,13019.4,,2026-11-26T00:23:50,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B7_batch,L,5256600,csv→parquet,spark,silver,1,280.5,,,13019.4,,2026-11-26T00:23:50,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B7_batch,L,5256600,csv→parquet,spark,gold,1,47.18,,,13019.4,,2026-11-26T00:23:50,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B7_batch,L,5256600,csv→parquet,spark,skor,1,14.97,,,13019.4,,2026-11-26T00:23:50,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B7_batch,L,5256600,csv→parquet,spark,rapor,1,0.86,,,13019.4,,2026-11-26T00:23:50,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12
+B7_batch,L,5256600,csv→parquet,spark,toplam,1,347.76,,,13019.4,,2026-11-26T00:23:50,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (14c/20t)",31.7,Windows 11,3.12.10,4.3.0,17.0.12

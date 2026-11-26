@@ -1,0 +1,157 @@
+{
+  "telemetri_satir": 876100,
+  "pozitif_oran_failure_24h": 0.01961,
+  "pozitif_satir_failure_24h": 17184,
+  "sensor_ozet": {
+    "volt": {
+      "count": 876100.0,
+      "mean": 170.778,
+      "std": 15.509,
+      "min": 97.334,
+      "25%": 160.305,
+      "50%": 170.607,
+      "75%": 181.004,
+      "max": 255.125
+    },
+    "rotate": {
+      "count": 876100.0,
+      "mean": 446.605,
+      "std": 52.674,
+      "min": 138.432,
+      "25%": 412.306,
+      "50%": 447.558,
+      "75%": 482.177,
+      "max": 695.021
+    },
+    "pressure": {
+      "count": 876100.0,
+      "mean": 100.859,
+      "std": 11.049,
+      "min": 51.237,
+      "25%": 93.498,
+      "50%": 100.426,
+      "75%": 107.555,
+      "max": 185.952
+    },
+    "vibration": {
+      "count": 876100.0,
+      "mean": 40.385,
+      "std": 5.37,
+      "min": 14.877,
+      "25%": 36.777,
+      "50%": 40.237,
+      "75%": 43.785,
+      "max": 76.791
+    }
+  },
+  "grafik1": {
+    "makine": 83,
+    "ariza_zamani": "2015-01-16 06:00:00",
+    "bilesen": "comp4"
+  },
+  "korelasyon": {
+    "volt": {
+      "volt": 1.0,
+      "rotate": -0.0015,
+      "pressure": 0.0017,
+      "vibration": 0.0024
+    },
+    "rotate": {
+      "volt": -0.0015,
+      "rotate": 1.0,
+      "pressure": -0.0007,
+      "vibration": -0.0031
+    },
+    "pressure": {
+      "volt": 0.0017,
+      "rotate": -0.0007,
+      "pressure": 1.0,
+      "vibration": 0.0014
+    },
+    "vibration": {
+      "volt": 0.0024,
+      "rotate": -0.0031,
+      "pressure": 0.0014,
+      "vibration": 1.0
+    }
+  },
+  "ariza_bilesen": {
+    "comp1": 192,
+    "comp2": 259,
+    "comp3": 131,
+    "comp4": 179
+  },
+  "ariza_makine_basina_model": {
+    "model1": 11.81,
+    "model2": 9.88,
+    "model3": 6.31,
+    "model4": 5.72
+  },
+  "ariza_makine_basina_yas": {
+    "0-5": 5.9,
+    "6-10": 5.38,
+    "11-15": 9.21,
+    "16-20": 9.52
+  },
+  "makine_sayisi_model": {
+    "model1": 16,
+    "model2": 17,
+    "model3": 35,
+    "model4": 32
+  },
+  "ariza_oncesi_24s_z_sapma": {
+    "comp1": {
+      "volt": 1.29,
+      "rotate": -0.073,
+      "pressure": 0.058,
+      "vibration": 0.017
+    },
+    "comp2": {
+      "volt": 0.031,
+      "rotate": -1.466,
+      "pressure": 0.06,
+      "vibration": 0.073
+    },
+    "comp3": {
+      "volt": 0.04,
+      "rotate": -0.063,
+      "pressure": 2.114,
+      "vibration": 0.001
+    },
+    "comp4": {
+      "volt": 0.01,
+      "rotate": -0.098,
+      "pressure": 0.017,
+      "vibration": 1.804
+    }
+  },
+  "hata_kodu_zamanlamasi": {
+    "arizaya_24s_kala_saat_orani": 0.0197,
+    "error1": {
+      "adet": 1010,
+      "ariza_oncesi_24s_orani": 0.1941,
+      "lift": 9.86
+    },
+    "error2": {
+      "adet": 988,
+      "ariza_oncesi_24s_orani": 0.2743,
+      "lift": 13.94
+    },
+    "error3": {
+      "adet": 838,
+      "ariza_oncesi_24s_orani": 0.3246,
+      "lift": 16.5
+    },
+    "error4": {
+      "adet": 727,
+      "ariza_oncesi_24s_orani": 0.2022,
+      "lift": 10.28
+    },
+    "error5": {
+      "adet": 356,
+      "ariza_oncesi_24s_orani": 0.5028,
+      "lift": 25.56
+    }
+  },
+  "ayni_saatte_birden_fazla_bilesen_arizasi": 84
+}
